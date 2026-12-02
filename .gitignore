@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Frontend build caches & dependencies (frontend/out is kept for single-container deployment)
+frontend/node_modules/
+frontend/.next/
+
+# Large raw/processed training corpora (not needed for serving)
+data/processed/
+
+# Local OS files
+.DS_Store

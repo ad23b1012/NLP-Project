@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Keep the app usable offline and in restricted school networks. */
+  --font-nunito: "Avenir Next", "Segoe UI", ui-rounded, system-ui, sans-serif;
+  --font-fredoka: "Arial Rounded MT Bold", "Avenir Next", "Segoe UI", ui-rounded, system-ui,
+    sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top left, #eef4ff 0%, #f8faff 48%, #fff8eb 100%);
+  color: #182039;
+  min-height: 100vh;
+}
+
+.toy-btn {
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.toy-btn:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+@keyframes cup-shake {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  20% { transform: rotate(-7deg) translateY(-3px); }
+  40% { transform: rotate(7deg) translateY(-2px); }
+  60% { transform: rotate(-5deg) translateY(-3px); }
+  80% { transform: rotate(4deg) translateY(-1px); }
+}
+
+.animate-cup-shake {
+  animation: cup-shake 0.38s ease-in-out infinite;
+}
